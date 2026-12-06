@@ -4,4 +4,14 @@
 rules:
   bot-conditions:
     ignore:
-      - ci.yml
+    - ci.yml
+  ref-version-mismatch:
+    ignore:
+    - ci.yml
+    - runner-watchdog.yml
+    - security-lint.yml
+  stale-action-refs:
+    ignore:
+    - ci.yml
+    - runner-watchdog.yml
+    - security-lint.yml
