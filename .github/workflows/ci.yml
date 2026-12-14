@@ -7,6 +7,8 @@ on:
       - ".github/**"
       - ".commitlintrc.yml"
       - "renovate.json"
+      - "REUSE.toml"
+      - ".reuse/**"
       - "src/**"
       - "tests/**"
       - "package.json"
