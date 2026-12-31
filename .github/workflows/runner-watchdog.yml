@@ -14,4 +14,4 @@ permissions:
 
 jobs:
   watchdog:
-    uses: clouatre-labs/.github/.github/workflows/runner-watchdog.yml@e447fbbfe3b4260117b7daaa2a45a7d61f2e52cd # main
+    uses: clouatre-labs/.github/.github/workflows/runner-watchdog.yml@81f4a6cefe6396f8e4395cc54bd746d34afdc03b # main
